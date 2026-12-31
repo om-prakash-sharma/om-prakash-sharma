@@ -6,7 +6,7 @@
 Python • Node.js • JavaScript • AI Agents (Google ADK, Vertex AI) • GCP • Docker • Kubernetes • Nginx
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://om-prakash-sharma.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/om-prakash-sharma-b73582b9/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/om-prakash-sharma-it/)
 ![Profile Views](https://komarev.com/ghpvc/?username=om-prakash-sharma&color=blue&style=flat-square)
 
 </div>
