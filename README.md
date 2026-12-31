@@ -1,68 +1,60 @@
 <div align="center">
 
-# 👋 Hi, I'm Om Prakash Sharma
-### **Technical Lead & Full Stack Architect** 🚀
+# Hi, I'm Om Prakash Sharma 👋
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Experience-11%2B%20Years-orange?style=flat-square" alt="Experience" />
-  <img src="https://img.shields.io/badge/Status-Available%20for%20Opportunities-success?style=flat-square" alt="Status" />
-</p>
+**Engineering Manager (11+ yrs) | Distributed Systems & Microservices**  
+Python • Node.js • JavaScript • AI Agents (Google ADK, Vertex AI) • GCP • Docker • Kubernetes • Nginx
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://om-prakash-sharma.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/om-prakash-sharma)
+![Profile Views](https://komarev.com/ghpvc/?username=om-prakash-sharma&color=blue&style=flat-square)
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
-* 🔭 I specialize in architecting and scaling **Enterprise SaaS Platforms, Cybersecurity Products, and SAP-integrated In-House Portals**.
-* 💼 Currently driving technical execution, product architecture, and engineering teams at **JioStar India Pvt. Ltd.** as a **Engineering Manager**.
-* ⚡ Experienced in owning complete software development lifecycles (SDLC)—from business requirement gathering (BU) to On-Prem/Cloud infrastructure and production deployment.
+### About Me
+
+I've been building software for over 11 years across media, billing, and HR domains. For the past ~3 years, I've been working as an **Engineering Manager at JioStar** (previously **Technical Lead at HabileLabs**), leading engineering teams while staying hands-on with architecture, code, and infra.
+
+Most of my day-to-day involves:
+- Leading delivery and mentoring engineers across microservices, internal enterprise portals, and APIs
+- Designing distributed systems, auth flows (SSO / RBAC with Azure Entra ID), and scalable backends
+- Writing production code in **Node.js**, **Python (FastAPI)**, **JavaScript/TypeScript**, **React**, and **Angular**
+- Handling deployments, **Nginx** reverse proxying & load balancing, **Docker**, and **Kubernetes** across **GCP**, **AWS**, and on-prem Linux boxes
+- Moving services from cloud to on-prem and shutting down legacy apps to save infra costs
+- Building AI automation and document-extraction tools using **Google ADK**, **Gemini / Vertex AI**, and **Claude tool calling**
 
 ---
 
-### 🛠️ Tech Stack & Ecosystem
+### What I Work With
 
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Frontend** | React.js, AngularJS, Ionic, PWA |
-| **Backend** | Node.js, Python, Express.js, NestJS, FastAPI, GraphQL, REST APIs, Streams |
-| **Databases & Caching** | PostgreSQL, MongoDB, MySQL, Redis |
-| **Cloud & DevOps** | Google Cloud Platform (GCP), AWS, Docker, Microservices, CI/CD, Nginx |
-| **Enterprise & Security** | WebSocket, SSE, Redis Pub/Sub, gRPC, OAuth2, RBAC, JWT, Rate limiting, Data encryption, OWASP practices |
+**Languages & Frameworks**  
+Python • Node.js • JavaScript • TypeScript • FastAPI • Express.js • React • Angular
 
----
+**Data & Messaging**  
+MongoDB • Redis • ChromaDB • Socket.io
 
-### 🏢 Major Domains & Featured Projects
+**Cloud, DevOps & Infra**  
+Google Cloud (GCP) • AWS • Docker • Kubernetes • Nginx (Reverse Proxy & Load Balancing) • Linux VMs
 
-* **🏛️ In-House Corporate Systems & Enterprise Applications (JioStar):**
-  * *Vendor Portal (SIPL & D18)*: A comprehensive vendor management system enabling registrations, Vendor Registration Forms (VRFs), PAN/GSTIN updates, and multi-tier commercial invoice approvals integrated with SAP.
-  * *Customer Portal*: An onboarding portal enabling customers to create accounts, submit personal/tax details, and drive multi-department approval workflows across Sales, Credit Control, and MDM teams with automated SAP integration.
-  * *Invoice Portals*: Secure agency invoice tracking workflows.
-  * *Expense Portal*: Multi-tier approval workflows with direct SAP financial synchronization.
-  * *Mashal (Pro Kabaddi League)*: Internal session, player info, franchise, match scheduling, and post-season reporting platform built with React and Ruby on Rails.
-  * *PKL NYP Nomination Portal*: Player lifecycle and KYC verification management portal.
-  * *RIPA Tool*: Request Intake Process Automation and IT support ticket management portal with bulk Jira creation.
-  * *SAP-HR Microservice*: Centralized employee data synchronization bridge across enterprise clients (Uber, Thomas Cook, Truworth).
-
-* **🛡️ Cybersecurity Products (RevBits):**
-  * *Email Security (ES)* & *Security Awareness Training (SAT)*: Advanced phishing campaign simulation and mail security platforms.
-  * *Endpoint Security (EPS)* & *Pentester*: Workstation monitoring, socket communication, and encrypted vulnerability tracking.
+**AI & Automation**  
+Google ADK • Vertex AI • Gemini • Claude Tool Calling • RAG Pipelines
 
 ---
 
-### 📊 GitHub Stats
+### Recent Work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=om-prakash-sharma&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=om-prakash-sharma&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+- **Email & Document Extraction Agent** — A pipeline built with Python, Google ADK, and Gemini (Vertex AI) to pull structured data out of `.msg` and `.eml` procurement emails with Pydantic validation.
+- **RAG Assistant with Tool Calling** — FastAPI + Socket.io backend using Claude tool calling and ChromaDB for internal query workflows.
+- **Enterprise Billing, HR & Privacy Systems** — Led architecture and delivery for centralized SAP-HR integrations, invoice portals, and data-erasure workflows with SSO/RBAC.
+- **Cloud-to-On-Prem Migration & Infra Setup** — Migrated legacy workloads off AWS to on-prem VMs and managed Dockerized deployments behind Nginx load balancers.
 
 ---
 
-### 📫 Connect with Me
-* 💼 LinkedIn: [Om Prakash Sharma](https://www.linkedin.com/in/om-prakash-sharma-b73582b9)
-* ✉️ Email: om.sharma@outlook.in
+<div align="center">
 
-<!---
-om-prakash-sharma/om-prakash-sharma is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=om-prakash-sharma&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=om-prakash-sharma&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
